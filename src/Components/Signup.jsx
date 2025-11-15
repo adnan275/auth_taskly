@@ -3,6 +3,7 @@ import { createUserWithEmailAndPassword } from "firebase/auth";
 import { auth } from "../firebase/firebaseConfig";
 import { Link, useNavigate } from "react-router-dom";
 import "./Signup.css";
+// hii
 
 export default function Signup() {
   const [email, setEmail] = useState("");
